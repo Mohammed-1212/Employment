@@ -1,0 +1,51 @@
+fun main(){
+
+
+    var sentence = arrayListOf<String>()
+    var sentence_length = arrayListOf<Int>()
+    var sentence_index = arrayListOf<Int>()
+
+
+
+    println("الرجاء ادخال كم عدد الجمل")
+    var counter = readLine()!!.toInt()
+
+    for (i in 0 until counter) {
+
+       println("ادخل الجمله")
+       var x = readLine()!!.toString()
+
+        sentence_index.add(i+1)
+
+       sentence.add(x)
+       sentence_length.add(x.length)
+
+
+    }
+
+        println("الترتيب تصاعدي")
+
+        sentence.sort()
+        sentence_length.sort()
+        sentence_index.sort()
+
+
+    println("Sentence\t" + "Length\t" + "Index")
+    for (i in 0 until counter) {
+
+        println("${sentence[i]}\t\t ${sentence_length[i]}\t\t ${sentence_index[i]}\t")
+    }
+
+    println("الترتيب تنازلي")
+
+    sentence.reverse()
+    sentence_length.reverse()
+    sentence_index.reverse()
+
+    println("Sentence\t" + "Length\t" + "Index")
+    for (i in 0 until counter) {
+
+        println("${sentence[i]}\t\t ${sentence_length[i]}\t\t ${sentence_index[i]}\t")
+    }
+
+}
